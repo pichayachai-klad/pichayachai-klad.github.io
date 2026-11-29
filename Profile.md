@@ -43,6 +43,23 @@ I enjoy working across the stack, from designing APIs and backend services to bu
 
 ![Odoo](./imgs/odoo.svg)
 ![Strapi](./imgs/strapi.svg)
+![Oracle APEX](./imgs/apex.svg)
+
+---
+
+## 🛠️ Featured Work
+
+### 🏛️ Enterprise Website Revamp
+
+Rebuilt the corporate website for a public company limited (PCL) from the ground up, making it easier for visitors to use and fully dynamic, so the team can manage and update content through a CMS without touching code.
+
+**Built with:** Next.js · Strapi · TypeScript
+
+### 🚚 LINE OA Delivery System
+
+A delivery management system where customers interact through **LINE Official Account**, while staff handle everything in an **Odoo** back office, from receiving orders to dispatching and delivering parcels through a clear, step-by-step workflow.
+
+**Built with:** LINE OA · Odoo · NestJS · Next.js
 
 ---
 
