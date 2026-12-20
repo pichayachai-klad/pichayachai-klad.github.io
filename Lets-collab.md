@@ -36,21 +36,21 @@
 
 แสดงผู้ใช้ทั้งสามคนที่เชื่อมต่ออยู่พร้อมกัน พร้อม IP ต้นทางของแต่ละเครื่อง
 
-![ผลลัพธ์ who บนเซิร์ฟเวอร์](imgs/who.png)
+![ผลลัพธ์ who บนเซิร์ฟเวอร์](imgs/server-who.png)
 
 ### มุมมองจากฝั่งผู้ใช้
 
 **pichayachai** บน macOS (Terminal)
 
-![pichayachai บน macOS](imgs/pichayachai-whoami.png)
+![pichayachai บน macOS](imgs/pichayachai-who.png)
 
 **chanon** บน iPadOS (WebSSH)
 
-![chanon บน iPadOS](imgs/chanon-whoami.png)
+![chanon บน iPadOS](imgs/chanon-who.png)
 
 **sahasap** บน Android (Termius)
 
-![sahasap บน Android](imgs/sahasap-whoami.png)
+![sahasap บน Android](imgs/sahasap-who.jpg)
 
 
 ## สมาชิกกลุ่ม CTUK
