@@ -51,3 +51,10 @@
 **sahasap** บน Android (Termius)
 
 ![sahasap บน Android](imgs/sahasap-whoami.png)
+
+
+## สมาชิกกลุ่ม CTUK
+ 
+Pichayachai Kladprom 6630200438 [Github Page](https://pichayachai-klad.github.io/Profile)
+Chanon Sirisuk 6630200128 [Github Page](https://chanon-git-hub.github.io/Profile)  
+Sahasap Photikham 6630200616 [Github Page](https://salmon645.github.io/Profile)
