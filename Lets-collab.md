@@ -6,7 +6,7 @@
 
 | รายการ | ค่าที่ใช้ |
 |--------|-----------|
-| เซิร์ฟเวอร์ | Ubuntu บน WSL2 (ทำงานบน Windows) |
+| เซิร์ฟเวอร์ | Ubuntu 22.04 LTS บน WSL2 (ทำงานบน Windows 11) |
 | IP | `192.168.21.106` |
 | พอร์ต SSH | `2222` |
 | เครือข่าย | Wi-Fi วงเดียวกัน, WSL ใช้โหมด mirrored |
@@ -18,17 +18,35 @@
 
 | ผู้ใช้ | เครื่อง/แอป | Terminal | IP ที่ `who` แสดง |
 |--------|-------------|----------|---------------------|
-| `pichayachai` | macOS, Terminal | pts/2 | 192.168.21.102 |
-| `chanon` | iPadOS, WebSSH | pts/4 | 192.168.21.108 |
-| `sahasap` | Android, Termius | pts/3 | 192.168.21.116 |
+| `pichayachai` | macOS, Terminal | pts/3 | 192.168.21.102 |
+| `chanon` | iPadOS, WebSSH | pts/4 | 192.168.21.116 |
+| `sahasap` | Android, Termius | pts/5 | 192.168.21.108 |
 
 ## วิธีที่ทำ
 
-1. ติดตั้ง Ubuntu บน WSL และลง `openssh-server`
-2. สร้างผู้ใช้ของแต่ละคนด้วย `adduser` (`pichayachai`, `chanon`, `sahasap`)
-3. ตั้ง `networkingMode=mirrored` ใน `.wslconfig` เพื่อให้เครื่องอื่นในวง Wi-Fi มองเห็น WSL
-4. เปิดไฟร์วอลล์ของ Windows ให้พอร์ต 2222 รับการเชื่อมต่อขาเข้า
-5. เริ่ม `sshd` แล้วให้ทุกคนเชื่อมต่อพร้อมกัน จากนั้นรัน `who` บนเซิร์ฟเวอร์
+## วิธีที่ทำ
+
+1. **ติดตั้งเซิร์ฟเวอร์:** ลง Ubuntu 22.04 บน WSL2 แล้วติดตั้ง `openssh-server`
+2. **สร้างผู้ใช้ตามชื่อสมาชิก:**
+   ```bash
+   sudo adduser pichayachai
+   sudo adduser chanon
+   sudo adduser sahasap
+   ```
+3. **เปลี่ยนพอร์ตเป็น 2222:** Ubuntu 22.04 เปิด sshd ผ่าน `ssh.socket` จึงต้องตั้งที่ socket
+   ```bash
+   mkdir -p /etc/systemd/system/ssh.socket.d
+   cat > /etc/systemd/system/ssh.socket.d/listen.conf <<'EOF'
+   [Socket]
+   ListenStream=
+   ListenStream=2222
+   EOF
+   systemctl daemon-reload
+   systemctl restart ssh.socket ssh
+   ```
+4. **ให้เครื่องอื่นในวง Wi-Fi เข้าถึง WSL:** ตั้ง `networkingMode=mirrored` ใน `.wslconfig` แล้ว `wsl --shutdown`
+5. **เปิดไฟร์วอลล์พอร์ต 2222:** ทั้งกฎขาเข้าของ Windows Firewall และกฎ Hyper-V Firewall
+6. **เชื่อมต่อพร้อมกัน:** แต่ละคนรัน `ssh <ชื่อ>@192.168.21.106 -p 2222` จากแอปของตัวเอง แล้วรัน `whoami` และ `who`
 
 ## ผลการทดสอบ
 
