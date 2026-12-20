@@ -11,6 +11,12 @@
 ลิงก์ส่งงาน: [Role-Based Access Control (RBAC)](RBAC)
 
 ### 3. X'mas & NY Card
-Encode & Decode
+ใช้รูปถ่ายรวมทำการ์ดอวยพรที่ซ่อนข้อมูลส่วนตัวด้วย Steganography
  
 ลิงก์ส่งงาน: [X'mas & NY Card](Steg)
+
+### 4. Integrity Checking in Linux
+สร้างไฟล์และแก้ไขข้อมูลเพื่อดูการเปลี่ยนแปลงของค่า Hash
+ 
+ลิงก์ส่งงาน: [Integrity Checking](Integrity-Checking)
+
