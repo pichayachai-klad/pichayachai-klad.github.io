@@ -9,3 +9,8 @@
 อธิบายความหมายของคำศัพท์ด้าน Security
  
 ลิงก์ส่งงาน: [Role-Based Access Control (RBAC)](RBAC)
+
+### 3. X'mas & NY Card
+Encode & Decode
+ 
+ลิงก์ส่งงาน: [X'mas & NY Card](Steg)
