@@ -73,8 +73,8 @@
 
 ## สมาชิกกลุ่ม CTUK
  
-Pichayachai Kladprom 6630200438 [Github Page](https://pichayachai-klad.github.io/Profile)
+Pichayachai Kladprom 6630200438 [Github Page](https://pichayachai-klad.github.io/Lets-collab)
 
-Chanon Sirisuk 6630200128 [Github Page](https://chanon-git-hub.github.io/Profile)
+Chanon Sirisuk 6630200128 [Github Page](https://chanon-git-hub.github.io/Lets-collab)
 
-Sahasap Photikham 6630200616 [Github Page](https://salmon645.github.io/Profile)
+Sahasap Photikham 6630200616 [Github Page](https://salmon645.github.io/Lets-collab)
