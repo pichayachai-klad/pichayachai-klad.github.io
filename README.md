@@ -26,5 +26,6 @@
 ลิงก์ส่งงาน: [Let’s Collab](Lets-collab)
 
 ### 6. Security Control
+อธิบายเรื่อง Security Control ในชีวิตประจำวันมา 2 เรื่อง
  
 ลิงก์ส่งงาน: [Key-Card-Access](Key-Card-Access) | [MFA](MFA)
