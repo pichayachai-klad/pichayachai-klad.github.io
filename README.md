@@ -24,3 +24,7 @@
 ให้สมาชิกกลุ่ม ssh มาอยู่ร่วมกัน จากต่างแอป/ระบบ
  
 ลิงก์ส่งงาน: [Let’s Collab](Lets-collab)
+
+### 6. Security Control
+ 
+ลิงก์ส่งงาน: [Key-Card-Access](Key-Card-Access) | [MFA](MFA)
