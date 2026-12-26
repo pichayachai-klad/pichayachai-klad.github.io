@@ -9,7 +9,6 @@
 - ระบบเว็บของมหาวิทยาลัย
 - บัญชีอีเมล เช่น Google และ Microsoft
 - GitHub
-- แอปธนาคาร
 
 ### Type of Security Control
 
@@ -25,7 +24,7 @@
 
 ## รูปภาพสมาชิกกับ Control
 
-![สมาชิกกลุ่มกับหน้าเว็บมหาวิทยาลัยที่ขอรหัสจาก Authenticator](imgs/mfa.jpg)
+![สมาชิกกลุ่มกับหน้าเว็บมหาวิทยาลัยที่ขอรหัสจาก Authenticator](imgs/MFA.jpg)
 
 ## สมาชิกกลุ่ม CTUK
 
