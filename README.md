@@ -28,4 +28,4 @@
 ### 6. Security Control
 อธิบายเรื่อง Security Control ในชีวิตประจำวันมา 2 เรื่อง
  
-ลิงก์ส่งงาน: [Key-Card-Access](Key-Card-Access) | [MFA](MFA)
+ลิงก์ส่งงาน: [Key-Card-Access](Key-Card-Access) / [MFA](MFA)
