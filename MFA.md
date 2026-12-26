@@ -30,6 +30,6 @@
 
 | No | Fullname | Student ID | Github Page |
 |----|----------|------------|-------------|
-| 1 | Pichayachai Kladprom | 6630200438 | [Finger-Scan-Access](https://pichayachai-klad.github.io/Finger-Scan-Access), [MFA](https://pichayachai-klad.github.io/MFA) |
-| 2 | Chanon Sirisuk | 6630200128 | [Finger-Scan-Access](https://chanon-git-hub.github.io/Finger-Scan-Access), [MFA](https://chanon-git-hub.github.io/MFA) |
-| 3 | Sahasap Photikham | 6630200616 | [Finger-Scan-Access](https://salmon645.github.io/Finger-Scan-Access), [MFA](https://salmon645.github.io/MFA) |
+| 1 | Pichayachai Kladprom | 6630200438 | [Key-Card-Access](https://pichayachai-klad.github.io/Key-Card-Access), [MFA](https://pichayachai-klad.github.io/MFA) |
+| 2 | Chanon Sirisuk | 6630200128 | [Key-Card-Access](https://chanon-git-hub.github.io/Key-Card-Access), [MFA](https://chanon-git-hub.github.io/MFA) |
+| 3 | Sahasap Photikham | 6630200616 | [Key-Card-Access](https://salmon645.github.io/Key-Card-Access), [MFA](https://salmon645.github.io/MFA) |
