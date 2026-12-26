@@ -7,8 +7,7 @@
 ### สถานที่พบเห็น
 
 - ระบบเว็บของมหาวิทยาลัย
-- บัญชีอีเมล เช่น Google และ Microsoft
-- GitHub
+- บัญชีอีเมล เช่น Google, Microsoft และ GitHub เป็นต้น
 
 ### Type of Security Control
 
